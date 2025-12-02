@@ -1,4 +1,4 @@
-# 📡 Network Protocol & Architecture
+# Network Protocol & Architecture
 
 This document details the communication layer located in `common/include/network/`.
 
@@ -13,7 +13,7 @@ The game uses a **Client-Server** model with an authoritative server.
 * **Protocol:** UDP (via `UdpSocket.hpp`) is used for all gameplay data to ensure low latency.
 * **Serialization:** We use a custom binary serialization to minimize bandwidth usage.
 
-### Classes
+### 1.1 Classes
 * **`NetworkServer.hpp`**: Manages the server lifecycle, accepts new clients, and runs the main broadcast loop.
 * **`NetworkClient.hpp`**: Handles connection to the server and processes incoming world updates.
 
@@ -23,7 +23,7 @@ The game uses a **Client-Server** model with an authoritative server.
 
 All data sent over the network follows a strict binary structure defined in `Protocol.hpp`.
 
-### Packet Header
+### 2.1 Packet Header
 Every packet starts with a fixed-size header:
 
 | Field | Type | Size | Description |
@@ -33,7 +33,7 @@ Every packet starts with a fixed-size header:
 | **SeqId** | `uint32_t` | 4 bytes | Sequence number for ordering/reliability. |
 | **Size** | `uint16_t` | 2 bytes | Size of the payload following the header. |
 
-### OpCodes Table
+### 2.2 OpCodes Table
 
 | OpCode | Name | Payload Data | Direction |
 | :--- | :--- | :--- | :--- |
