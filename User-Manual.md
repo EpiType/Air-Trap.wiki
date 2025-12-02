@@ -7,7 +7,7 @@ This document covers installation, configuration, gameplay rules, and accessibil
 
 ## 1. Installation Guide
 
-### Prerequisites
+### 1.1 Prerequisites
 Before building the project, ensure your system meets the following requirements:
 
 * **OS:** Linux (Ubuntu 20.04+ recommended) or Windows 10/11.
@@ -15,7 +15,7 @@ Before building the project, ensure your system meets the following requirements
 * **Build System:** CMake (3.17+).
 * **Package Manager:** Conan (or Vcpkg/CPM depending on your choice).
 
-### Build Instructions
+### 1.2 Build Instructions
 
 The project uses CMake to automate the build process across platforms.
 
@@ -58,7 +58,7 @@ cmake --build . --config Release
 ## 2. How to Run
 Since R-Type is a networked game, you must start the Server first, then connect one or more Clients.
 
-### Step 1: Start the Server
+### 2.1 Start the Server
 
 The server manages the game loop and synchronization.
 
@@ -67,7 +67,7 @@ The server manages the game loop and synchronization.
 # Example: ./r-type_server 4242
 ```
 
-### Step 2: Start the Client(s)
+### 2.2 Start the Client(s)
 
 Open a new terminal for each player.
 
@@ -80,7 +80,7 @@ Open a new terminal for each player.
 
 ## 3. Gameplay Guide
 
-### The Objective
+### 3.1 The Objective
 
 You are a pilot of the R-9 Arrowhead. Your mission is to blast off into deep space and destroy the evil Bydo Empire.
 
@@ -90,7 +90,7 @@ You are a pilot of the R-9 Arrowhead. Your mission is to blast off into deep spa
 
 - Cooperate: Play with up to 4 friends to defeat the bosses!
 
-### Controls
+### 3.2 Controls
 
 Action | Keyboard (Default) | Controller (Xbox/PS)
 -- | -- | --
@@ -107,33 +107,33 @@ The HUD displays your current score (Top Left) and Player Health (Top Right).
 ## 4. Accessibility Features
 We believe gaming should be for everyone. Our R-Type engine includes specific features to assist players with disabilities.
 
-### Visual Accessibility
+### 4.1 Visual Accessibility
 
 - **Colorblind Mode**: Distinct sprites and high-contrast pallets are used for projectiles to ensure visibility for Protanopia/Deuteranopia.
 
 - **Scalable UI**: The HUD elements scale with resolution to remain readable.
 
-### Auditory Accessibility
+### 4.2 Auditory Accessibility
 
 - **Visual Cues**: Critical sound effects (like taking damage or charging weapons) are accompanied by visual flashes or sprite changes.
 
 - **Volume Mixing**: Separate sliders for SFX and Music in the settings file.
 
-### Motor Accessibility
+### 4.3 Motor Accessibility
 
 - **Key Remapping**: All controls can be reconfigured via the config/keys.cfg file (or In-Game Menu).
 
 - **Input Tolerance**: The game supports a slight "Coyote Time" to make dodging more forgiving.
 
-## Troubleshooting
+## 5. Troubleshooting
 
-#### Client cannot connect?
+#### 5.1 Client cannot connect?
 
 - Ensure the Server is running before the Client.
 
 - Check that your firewall allows UDP traffic on the selected port.
 
-#### Graphic glitches?
+#### 5.2 Graphic glitches?
 
 - Ensure your GPU drivers are up to date.
 
