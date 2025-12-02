@@ -5,7 +5,7 @@ This document covers installation, configuration, gameplay rules, and accessibil
 
 ---
 
-## 🛠️ 1. Installation Guide
+## 1. Installation Guide
 
 ### Prerequisites
 Before building the project, ensure your system meets the following requirements:
@@ -19,7 +19,7 @@ Before building the project, ensure your system meets the following requirements
 
 The project uses CMake to automate the build process across platforms.
 
-#### 🐧 On Linux (Bash)
+#### On Linux (Bash)
 ```bash
 # 1. Clone the repository
 git clone [https://github.com/](https://github.com/)[YOUR_REPO]/r-type.git
@@ -36,7 +36,7 @@ cmake .. -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 cmake --build .
 ```
 
-#### 🪟 On Windows (PowerShell)
+#### On Windows (PowerShell)
 ```bash
 # 1. Clone the repository
 git clone [https://github.com/](https://github.com/)[YOUR_REPO]/r-type.git
@@ -55,7 +55,7 @@ cmake --build . --config Release
 
 **Note**: The executables (r-type_server and r-type_client) will be located in the bin/ folder or directly in the build/ folder depending on configuration.
 
-## 🚀 2. How to Run
+## 2. How to Run
 Since R-Type is a networked game, you must start the Server first, then connect one or more Clients.
 
 ### Step 1: Start the Server
@@ -78,7 +78,7 @@ Open a new terminal for each player.
 ```
 
 
-## 🕹️ 3. Gameplay Guide
+## 3. Gameplay Guide
 
 ### The Objective
 
@@ -104,28 +104,28 @@ Quit Game | Escape | Start / Options
 
 The HUD displays your current score (Top Left) and Player Health (Top Right).
 
-## ♿ 4. Accessibility Features
+## 4. Accessibility Features
 We believe gaming should be for everyone. Our R-Type engine includes specific features to assist players with disabilities.
 
-### 👁️ Visual Accessibility
+### Visual Accessibility
 
 - **Colorblind Mode**: Distinct sprites and high-contrast pallets are used for projectiles to ensure visibility for Protanopia/Deuteranopia.
 
 - **Scalable UI**: The HUD elements scale with resolution to remain readable.
 
-### 👂 Auditory Accessibility
+### Auditory Accessibility
 
 - **Visual Cues**: Critical sound effects (like taking damage or charging weapons) are accompanied by visual flashes or sprite changes.
 
 - **Volume Mixing**: Separate sliders for SFX and Music in the settings file.
 
-### 🎮 Motor Accessibility
+### Motor Accessibility
 
 - **Key Remapping**: All controls can be reconfigured via the config/keys.cfg file (or In-Game Menu).
 
 - **Input Tolerance**: The game supports a slight "Coyote Time" to make dodging more forgiving.
 
-## ❓ Troubleshooting
+## Troubleshooting
 
 #### Client cannot connect?
 
