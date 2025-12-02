@@ -16,21 +16,21 @@
 ---
 
 ### 🏛️ Engine Architecture
-- [**High-Level Overview**](Architecture)
-- [The ECS Core](Architecture#--2-the-ecs-entity-component-system)
-    - [Registry & Entities](Architecture#the-registry-registryhpp)
-    - [Components List](Architecture#components)
-    - [Systems Logic](Architecture#systems)
-- [Event Bus System](Architecture#--3-the-event-bus)
+- [**High-Level Overview**](Engine-Architecture)
+- [The ECS Core](Engine-Architecture#--2-the-ecs-entity-component-system)
+    - [Registry & Entities](Engine-Architecture#the-registry-registryhpp)
+    - [Components List](Engine-Architecture#components)
+    - [Systems Logic](Engine-Architecture#systems)
+- [Event Bus System](Engine-Architecture#--3-the-event-bus)
 
 ---
 
 ### 📡 Networking
-- [**Network Architecture**](Protocol)
-- [**Protocol RFC**](Protocol#--2-binary-protocol-protocolhpp)
-    - [Packet Structure](Protocol#packet-header)
-    - [OpCodes List](Protocol#opcodes-table)
-- [Lag Compensation](Protocol#--3-lag-compensation)
+- [**Network Architecture**](Network-Protocol)
+- [**Protocol RFC**](Network-Protocol#--2-binary-protocol-protocolhpp)
+    - [Packet Structure](Network-Protocol#packet-header)
+    - [OpCodes List](Network-Protocol#opcodes-table)
+- [Lag Compensation](Network-Protocol#--3-lag-compensation)
 
 ---
 
