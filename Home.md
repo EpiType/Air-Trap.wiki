@@ -27,7 +27,7 @@
 
 ---
 
-## Project Overview
+## 1. Project Overview
 
 Welcome to the official documentation for our **R-Type** project.
 
@@ -35,7 +35,7 @@ This project is a technical demonstration of advanced C++ software engineering. 
 
 We adopted a strict separation between the Engine Core and the Game Logic, ensuring modularity, performance, and maintainability across Linux and Windows platforms.
 
-### The Game in Action
+### 1.1 The Game in Action
 
 ![Gameplay Showcase](https://i.redd.it/2mqa9gyydilz.gif)
 
@@ -43,34 +43,34 @@ We adopted a strict separation between the Engine Core and the Game Logic, ensur
 
 ---
 
-## Key Features
+## 2. Key Features
 
-### The Engine Core
+### 2.1 The Engine Core
 * **Custom ECS (Entity-Component-System):** A Data-Oriented design pattern for high-performance entity management and decoupled systems.
 * **Cross-Platform Build:** Fully automated CMake build system supporting both GCC/Clang (Linux) and MSVC (Windows).
 * **Dependency Management:** Clean 3rd-party library handling using a Package Manager.
 
-### Networking & Architecture
+### 2.2 Networking & Architecture
 * **Authoritative Server:** The server is the single source of truth, running the game logic frame by frame.
 * **Multithreaded Server:** Non-blocking I/O handling multiple clients concurrently without stalling the main game loop.
 * **Binary Protocol:** A custom, highly optimized UDP binary protocol designed for real-time state synchronization.
 
-### The R-Type Game
+### 2.3 The R-Type Game
 * **Classic Gameplay:** Horizontal scrolling, waves of Bydos, and challenging environment.
 * **Multiplayer Co-op:** Up to 4 players fighting together over the network.
 
 ---
 
-## Documentation Navigator
+## 3. Documentation Navigator
 
-### For Players
+### 3.1 For Players
 
 | Section | Description |
 | :--- | :--- |
 | [**📥 Installation Guide**](./Installation-Guide) | How to build and run the Client and Server on Linux & Windows. |
 | [**🎮 User Manual & Accessibility**](./User-Manual) | Game controls, rules, and accessibility features. |
 
-### For Developers
+### 3.2 For Developers
 
 | Section | Description |
 | :--- | :--- |
@@ -81,7 +81,7 @@ We adopted a strict separation between the Engine Core and the Game Logic, ensur
 
 ---
 
-## The Team
+## 4. The Team
 
 We are a team of passionate developers, with clear technical and managerial responsibilities.
 
