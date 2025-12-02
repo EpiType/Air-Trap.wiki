@@ -63,14 +63,14 @@ We adopted a strict separation between the Engine Core and the Game Logic, ensur
 
 ## Documentation Navigator
 
-### For Players & Graders (Quick Start)
+### For Players
 
 | Section | Description |
 | :--- | :--- |
 | [**📥 Installation Guide**](./Installation-Guide) | How to build and run the Client and Server on Linux & Windows. |
 | [**🎮 User Manual & Accessibility**](./User-Manual) | Game controls, rules, and accessibility features. |
 
-### For Developers (Engine Deep Dive)
+### For Developers
 
 | Section | Description |
 | :--- | :--- |
