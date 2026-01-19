@@ -37,7 +37,7 @@
 ### 🛠️ Developer Corner
 - [**Contributing & Workflow**](Contributing)
 - [Build Scripts](Contributing#--1-building-the-project)
-- [Smart Commit Guide](Contributing#--2-smart-commit-strategy)
+- [Documentation diagrammes](Contributing#--2-smart-commit-strategy)
 - [Adding Assets](Contributing#--3-adding-assets)
 - [Tests & QA](Contributing#--4-testing)
 
